@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Ausasious Luxe — fine fragrances, composed to leave a lasting impression.">
+  <title>Ausasious Luxe | Fine Fragrance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <a class="brand" href="#home" aria-label="Ausasious Luxe home">
+      <span class="brand-mark">A</span>
+      <span>AUSASIOUS <b>LUXE</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#collection">Collection</a>
+      <a href="#story">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">The art of presence</p>
+        <h1>Perfume is the most intense form of memory.</h1>
+        <a class="button button-gold" href="#collection">Discover the collection <span>→</span></a>
+      </div>
+      <a class="scroll-cue" href="#collection" aria-label="Scroll to collection"><span></span></a>
+    </section>
+
+    <section class="intro" id="story">
+      <p class="section-number">01 — The House</p>
+      <div class="intro-copy reveal">
+        <p class="eyebrow">About Ausasious Luxe</p>
+        <h2>Created for those who never enter a room unnoticed.</h2>
+        <p>Ausasious Luxe creates distinctive fragrances with rich, refined compositions. Each scent is designed to unfold slowly, revealing elegance, depth, and an unforgettable signature.</p>
+        <a class="text-link" href="#contact">Discover our philosophy <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2>Signature fragrances</h2>
+        </div>
+        <p>Exquisite compositions. Exceptional presence.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter fragrances">
+        <button class="filter active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="woody">Woody</button>
+        <button class="filter" type="button" data-filter="floral">Floral</button>
+        <button class="filter" type="button" data-filter="oriental">Oriental</button>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card reveal" data-category="woody">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=88" alt="Noir Obsidian perfume bottle">
+            <span class="badge">Best seller</span>
+            <button class="quick-add" type="button" data-product="Noir Obsidian" data-price="189">Quick order</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p>Woody · Amber</p>
+              <h3>Noir Obsidian</h3>
+            </div>
+            <strong>$189</strong>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="floral">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=88" alt="Velvet Santal perfume bottle">
+            <button class="quick-add" type="button" data-product="Velvet Santal" data-price="165">Quick order</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p>Floral · Musk</p>
+              <h3>Velvet Santal</h3>
+            </div>
+            <strong>$165</strong>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="oriental">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1619994403073-2cec844b8eaa?auto=format&fit=crop&w=900&q=88" alt="Golden Oud perfume bottle">
+            <button class="quick-add" type="button" data-product="Golden Oud" data-price="220">Quick order</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p>Oriental · Oud</p>
+              <h3>Golden Oud</h3>
+            </div>
+            <strong>$220</strong>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="floral">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=900&q=88" alt="Rose Eternelle perfume bottle">
+            <span class="badge">New</span>
+            <button class="quick-add" type="button" data-product="Rose Eternelle" data-price="175">Quick order</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p>Floral · Spiced</p>
+              <h3>Rose Eternelle</h3>
+            </div>
+            <strong>$175</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience">
+      <div class="experience-image reveal">
+        <img src="https://images.unsplash.com/photo-1595425959632-34f2822322ce?auto=format&fit=crop&w=1200&q=88" alt="Luxury perfume and floral arrangement">
+      </div>
+      <div class="experience-copy reveal">
+        <p class="eyebrow">The Ausasious experience</p>
+        <h2>More than a scent. An aura.</h2>
+        <p>From the first opening note to the final trace on skin, every Ausasious Luxe fragrance is a considered expression of character.</p>
+        <div class="experience-values">
+          <div><strong>24h</strong><span>Exceptional wear</span></div>
+          <div><strong>100%</strong><span>Original compositions</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Private consultation</p>
+        <h2>Find your signature.</h2>
+        <p>Speak with our fragrance concierge and discover the scent that tells your story.</p>
+      </div>
+      <div class="contact-details reveal">
+        <a href="tel:+971500000000">+971 50 000 0000</a>
+        <a href="mailto:concierge@ausasiousluxe.com">concierge@ausasiousluxe.com</a>
+        <a class="button button-gold" id="whatsappButton" href="https://wa.me/971500000000?text=Hello%20Ausasious%20Luxe%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark">A</span>
+      <span>AUSASIOUS <b>LUXE</b></span>
+    </a>
+    <p>© 2026 Ausasious Luxe. All rights reserved.</p>
+    <div class="socials">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
